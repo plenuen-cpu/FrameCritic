@@ -1,11 +1,24 @@
-# Licensing review
+# FrameCritic licensing review
 
-Status: first-party licensing and third-party redistribution review pending. This document is not a license or legal clearance.
+Reviewed 2026-12-14 against source revision 4ce83e2 and the [model manifest](../app/src/main/assets/models/manifest.json).
 
-The repository is publicly visible, but no repository-wide source license has been identified. Do not assume public access permits reuse or redistribution.
+## Source licensing
 
-Before selecting a license, confirm ownership and authorization for first-party code and all contributed material. Review the actual upstream terms for the exact model revisions and dependencies, including redistribution of weights in APKs and source bundles, required notices, and any training-data or conversion provenance limitations.
+The repository review found no root license at 4ce83e2. Confirm the right to license the original code and documentation before adding a grant. Keep third-party code, binaries, weights, projectors, datasets, model cards and upstream notices outside that grant.
 
-See [MODELS.md](MODELS.md) for documented model provenance and candidate licenses, and the pinned model manifest at app/src/main/assets/models/manifest.json. Publisher license metadata is not independent verification. Preserve existing upstream notices and distinguish source code licensing from model and asset licensing.
+## Model evidence
 
-A proposed permissive license for original code can be considered after these checks. It must not purport to relicense third-party materials. Until then, no new blanket permission is granted by this document.
+| Files | Evidence and limitations |
+| --- | --- |
+| vision.gguf and mmproj.gguf | The [ggml-org revision](https://huggingface.co/ggml-org/SmolVLM2-500M-Video-Instruct-GGUF/blob/ccd7aae53bcb1997355c2f094959e72b3642ce17/README.md) and [original SmolVLM2 card](https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct) declare Apache-2.0. Preserve attribution for both the model and Q8 conversion. |
+| korean.gguf | [Qwen2.5-1.5B-Instruct GGUF](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/blob/91cad51170dc346986eccefdc2dd33a9da36ead9/README.md) declares Apache-2.0. This is the Q4_K_M text model. |
+| nima_aesthetic.tflite and nima_technical.tflite | The [bundled conversion card](../app/src/main/assets/licenses/NIMA-conversion-model-card.md) declares Apache-2.0. The [idealo source](https://github.com/idealo/image-quality-assessment) carries Apache-2.0. Verify the original checkpoint grants and any relevant dataset restrictions before redistributing the FP16 files. |
+| objects.tflite | The manifest points to Google's EfficientDet-Lite0 int8 v1. The MediaPipe software license alone does not establish the terms for this specific weight file. Obtain model-specific evidence before redistribution. |
+
+## Packaging checks
+
+- Preserve the [third-party notices](../app/src/main/assets/THIRD_PARTY_NOTICES.md) and [license files](../app/src/main/assets/licenses/). Keep the ggml copyright and MIT permission notice with the llama.cpp runtime.
+- For Apache-2.0 components, follow [section 4](https://www.apache.org/licenses/LICENSE-2.0#redistribution). Include the license, identify modified files, retain applicable source notices and reproduce relevant NOTICE attributions where supplied.
+- Check the resolved AndroidX, Kotlin, OpenCV, TensorFlow Lite and MediaPipe dependencies, transitive libraries and native binaries against the actual release. Verify model hashes and notices in both APK and ZIP. If a grant is unresolved, omit the material or defer distribution.
+
+This review covers source and published license evidence. It does not certify existing release archives, training data or device performance.

@@ -6,7 +6,7 @@ SmolVLM2-500M-Video-Instruct: Hugging Face Smol Models team, Apache-2.0. Q8_0 co
 
 Qwen2.5-1.5B-Instruct: Qwen / Alibaba Cloud, Apache-2.0, official Q4_K_M GGUF. https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF
 
-EfficientDet-Lite0 / MediaPipe: Google, Apache-2.0. https://ai.google.dev/edge/mediapipe/solutions/vision/object_detector ; https://github.com/google-ai-edge/mediapipe
+MediaPipe software: Google, Apache-2.0. Verify the separate terms for EfficientDet-Lite0 int8 v1 weights before redistribution. https://ai.google.dev/edge/mediapipe/solutions/vision/object_detector ; https://github.com/google-ai-edge/mediapipe
 
 OpenCV 4.12.0: OpenCV contributors, Apache-2.0. https://github.com/opencv/opencv
 

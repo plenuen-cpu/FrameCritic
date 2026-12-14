@@ -49,7 +49,7 @@
     "url": "https://storage.googleapis.com/mediapipe-models/object_detector/efficientdet_lite0/int8/1/efficientdet_lite0.tflite",
     "sha256": "0720bf247bd76e6594ea28fa9c6f7c5242be774818997dbbeffc4da460c723bb",
     "size": 4602795,
-    "license": "Apache-2.0",
+    "license": "Unverified for this weight file (MediaPipe software: Apache-2.0)",
     "source": "https://ai.google.dev/edge/mediapipe/solutions/vision/object_detector",
     "role": "EfficientDet-Lite0 COCO bounding boxes"
   }
