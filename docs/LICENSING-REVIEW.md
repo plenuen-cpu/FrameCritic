@@ -4,7 +4,9 @@ Reviewed 2026-12-14 against source revision 4ce83e2 and the [model manifest](../
 
 ## Source licensing
 
-The repository review found no root license at 4ce83e2. Confirm the right to license the original code and documentation before adding a grant. Keep third-party code, binaries, weights, projectors, datasets, model cards and upstream notices outside that grant.
+The [MIT License](../LICENSE) covers original FrameCritic application code, tests, build scripts and documentation. Include the copyright and permission notice when distributing copies or substantial portions. A copy is in the Android assets for packaged builds.
+
+The grant excludes third-party code, binaries, weights, projectors, datasets, model cards, upstream notices and other third-party assets, including materials fetched during a build. It does not grant rights in third-party names or imply endorsement.
 
 ## Model evidence
 

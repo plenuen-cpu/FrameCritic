@@ -4,7 +4,7 @@ This is a proposed plan, not a record of completed work or a guaranteed delivery
 
 ## Phase 1: reproducibility and distribution (days 1–30)
 
-- Review first-party source ownership and third-party model redistribution terms; choose a first-party license only after clearance.
+- Check incoming contributions for licensing compatibility and verify redistribution terms for each bundled model.
 - Document clean-checkout build and model acquisition; check pinned hashes and notices.
 - Establish a repeatable device validation checklist and capture failures honestly.
 

@@ -43,4 +43,6 @@ GitHub host inference proves the shipped model files execute on Linux CPU. It **
 - [Physical-device validation record](docs/DEVICE-TEST-REPORT.md)
 - [Licensing review status](docs/LICENSING-REVIEW.md)
 
-Public source availability does not itself grant an open-source license. First-party licensing and third-party redistribution review are pending.
+## License
+
+FrameCritic's original code and documentation are available under the [MIT License](LICENSE). Third-party models, datasets, libraries and upstream materials retain their own terms. See the [redistribution checklist](docs/LICENSING-REVIEW.md) before distributing builds with weights.

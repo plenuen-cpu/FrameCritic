@@ -12,4 +12,4 @@ Open an issue for substantial changes. Keep pull requests focused, explain the p
 
 Run relevant Kotlin unit tests, Android lint and build checks. Record commands, results and skipped tests. Never invent validation results. Use synthetic or properly licensed fixtures and remove personal metadata from examples.
 
-Please do not submit code, model weights or images unless you have permission to share them. Repository-wide licensing remains under review; public visibility is not a grant of redistribution rights. Contributions are subject to maintainer review and applicable licenses.
+Please do not submit code, model weights or images unless you have permission to share them. Contribute original code and documentation under the [MIT License](LICENSE). Identify third-party material and include its source, applicable terms and notices.

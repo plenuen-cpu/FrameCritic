@@ -6,4 +6,4 @@ The design keeps photo analysis local, with authenticated loopback communication
 
 Start with the [README](../README.md), [release artifacts](https://github.com/plenuen-cpu/FrameCritic/releases), [contribution guide](../CONTRIBUTING.md), [security policy](../SECURITY.md) and [proposed roadmap](ROADMAP.md).
 
-Host CI smoke tests and Android device testing are distinct. Physical-device performance and real-photo quality remain to be validated; see [validation](VALIDATION.md). Repository-wide source licensing remains under review.
+Host CI smoke tests and Android device testing are distinct. Physical-device performance and real-photo quality remain to be validated; see [validation](VALIDATION.md). The original code and documentation use the [MIT License](../LICENSE). See [third-party terms](LICENSING-REVIEW.md) for models and runtime components.
