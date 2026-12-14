@@ -33,3 +33,14 @@ The app is signed with a CI debug certificate. Successive runs may use different
 ## Verification honesty
 
 GitHub host inference proves the shipped model files execute on Linux CPU. It **does not prove Galaxy S25 Ultra Android runtime behavior**. No physical device is connected to this task. Device latency, peak RAM, thermal behavior and Korean critique quality on real photos remain to be tested. The device instrumentation test sources and APK are supplied. See `docs/VALIDATION.md`.
+
+## Project resources and contribution
+
+- [English project overview](docs/PROJECT-OVERVIEW.md)
+- [Contribution guide](CONTRIBUTING.md)
+- [Security policy](SECURITY.md)
+- [Proposed 90-day roadmap](docs/ROADMAP.md)
+- [Physical-device validation record](docs/DEVICE-TEST-REPORT.md)
+- [Licensing review status](docs/LICENSING-REVIEW.md)
+
+Public source availability does not itself grant an open-source license. First-party licensing and third-party redistribution review are pending.
